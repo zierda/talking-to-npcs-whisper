@@ -90,7 +90,10 @@ To test the characters without a microphone, copy `unity/selftest_example.txt` t
 
 ## Team and credits
 
-The game with voice commands was made by **Zerda Yaren Kürüm** for AIN4311. The language model and the menu search were added in a group project with **Ada Ergen** and **Burak Enöz** for AIN4312 (Bahçeşehir University, December 2026).
+Made at Bahçeşehir University for AIN4311 and, as a group project, AIN4312 (December 2026).
+
+- **Zerda Yaren Kürüm:** the idea, the Unity game with voice commands, fine-tuning the language model, and connecting the model and the menu search (RAG) to the game
+- **Ada Ergen** and **Burak Enöz:** the RAG and red-teaming tests
 
 **Use of AI:** we used Claude for parts of the code, for 280 of the 442 training lines, and as the LLM judge in the evaluation.
 
