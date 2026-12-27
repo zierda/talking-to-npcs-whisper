@@ -1,0 +1,6 @@
+mlx-lm[train]==0.32.2
+faiss-cpu
+onnxruntime
+tokenizers
+huggingface_hub
+numpy

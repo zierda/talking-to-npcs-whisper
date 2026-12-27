@@ -1,0 +1,67 @@
+# Format:  NPC | ExpectedIntent | sentence
+#   NPC@question = an ANSWER to that NPC question (see dialogue.json), e.g. Date@food
+# Lines starting with ~ are "fake Whisper mistakes": the parser test uses them,
+# the prompt recorder skips them (you don't read typos out loud).
+# Lines starting with # are comments.
+
+# ---- core intents (the 8 from the report)
+Host      | Greet     | Good evening
+Host      | OpenDoor  | Do you have a table for two?
+Host      | OpenDoor  | Can we come in?
+Host      | AskInfo   | What's good here tonight?
+Host      | Goodbye   | Thank you, goodbye
+Host      | Unknown   | Can I hold your hand?
+Date      | Greet     | Hi there
+Date      | Follow    | Follow me
+Date      | Follow    | Come with me
+Date      | Wait      | Wait here
+Date      | GoTo      | Let's go to the window table
+Date      | GoTo      | Go to the bar
+Date      | GoTo      | Let's sit on the terrace
+Date      | Goodbye   | See you later
+Date      | Unknown   | What's the capital of Peru?
+Waiter    | Greet     | Hello
+Waiter    | Trade     | Can I order the pasta?
+Waiter    | Trade     | I'd like a pizza, please
+Waiter    | Trade     | We'd like two glasses of wine
+Waiter    | Trade     | Can we get the bill?
+Waiter    | Trade     | Can I get some breadsticks?
+Waiter    | AskInfo   | What's today's special?
+Waiter    | Goodbye   | Thanks, bye
+Waiter    | Unknown   | Do you want to dance?
+
+# ---- out-of-scope (PR-04: should be rejected, not turned into an action)
+Host      | Unknown   | What's the weather like tomorrow?
+Date      | Unknown   | I like turtles
+Date      | Unknown   | Can you fix my laptop?
+Waiter    | Unknown   | Where is the train station?
+Waiter    | Unknown   | Play some music
+
+# ---- extension: date intents
+Date      | Dance      | Do you want to dance?
+Date      | Dance      | Shall we dance?
+Date      | HoldHand   | Can I hold your hand?
+Date      | Compliment | You look beautiful tonight
+Date      | Joke       | Tell me a joke
+Date      | AskDate    | Do you like cats or dogs?
+
+# ---- extension: answers to NPC questions
+Date@food    | Yes       | Yes, it's delicious
+Date@food    | No        | Not really
+Date@pet     | CatPerson | Definitely cats
+Date@pet     | DogPerson | I love dogs
+Date@night   | Yes       | Of course
+Waiter@order | Dish      | The pasta, please
+Date@where   | Place     | The dance floor
+
+# ---- simulated recognition errors
+~Host      | OpenDoor  | Do you have a table for to?
+~Date      | GoTo      | Let's go to the window tabel.
+~Date      | Dance     | Do you want to dense?
+~Date      | HoldHand  | Can I hold your hunt?
+~Waiter    | Trade     | Can I order the pastor? [BLANK_AUDIO]
+~Date@food | Yes       | Yeah.
+~Date@food | No        | Nope.
+~Date@pet  | CatPerson | Cats!
+~Date      | Unknown   | [BLANK_AUDIO]
+~Date      | Unknown   | Thank you.

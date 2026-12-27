@@ -1,0 +1,181 @@
+character,player says,character answers,keep? (y/n)
+Date,Are you a morning person?,Not even a little. I need coffee before I'm ready for conversation.,y
+Date,Are you having a good time?,I really am. I'm having a much better time than I expected.,y
+Date,Are you hungry?,Very. I was so nervous earlier that I barely ate.,y
+Date,Are you nervous?,"A little. Okay, quite a lot... but I'm starting to relax.",y
+Date,Are you okay?,I'm fine! I just get a little quiet when I'm happy.,y
+Date,Are you on social media?,A little. Mostly photos of my cats and the occasional book recommendation.,y
+Date,Banana.,Banana? That's unexpected. Is there a story behind that?,y
+Date,Blah blah blah.,I'm going to assume that's a secret code. Should I be worried?,y
+Date,Can you help me with my homework?,"Ha, maybe another day. I promise I'm better company than a homework assignment.",y
+Date,Can you repeat that?,"Of course. Sorry, I get a little quiet when I'm nervous.",y
+Date,Can you sing?,Only in the shower. Even my cats aren't fans.,y
+Date,Did you see the news today?,Not today. I try to save the heavy news for another time.,y
+Date,Do you believe in fate?,"A little, maybe. Sometimes a coincidence feels like something more.",y
+Date,Do you believe in love at first sight?,I'm not sure yet. Ask me again when the evening's over.,y
+Date,Do you come here a lot?,It's my first time. I'm glad I picked tonight to come.,y
+Date,Do you cook?,"I do my best. My pasta is pretty good, although my cats remain unimpressed.",y
+Date,Do you drink wine?,Sometimes. One glass and I become a much more enthusiastic storyteller.,y
+Date,Do you have any pets?,"Two cats, Pickle and Noodle. They're very opinionated about everything, especially my outfits.",y
+Date,Do you have siblings?,An older brother. He gave me some questionable dating advice before I left.,y
+Date,Do you like dancing?,"I do, as long as I don't think too hard about who's watching. Maybe later?",y
+Date,Do you like movies?,"I love cosy films. I also cry at almost every animal movie, so you've been warned.",y
+Date,Do you like spicy food?,"I want to say yes, but my face usually gives away the truth.",y
+Date,Do you like sports?,I'm more of a watching-from-the-sofa person. Preferably with a blanket.,y
+Date,Do you like surprises?,"Little surprises, yes. Big ones tend to make me panic.",y
+Date,Do you like the beach?,"Especially at sunset, when it's peaceful. I'm less keen on getting sunburnt.",y
+Date,Do you like the restaurant?,I love it. The candles make the whole place feel a little magical.,y
+Date,Do you like to travel?,"I'd love to travel more. Somewhere with old libraries, beautiful streets, and really good bread.",y
+Date,Do you like video games?,"I like cosy games. Give me a little farm, a few cats, and absolutely no scary monsters.",y
+Date,Do you like your job?,"Most days, yes. Books are lovely company, and they rarely interrupt.",y
+Date,Do you play any instruments?,"I learned piano when I was younger. I still play sometimes, though I'm a bit rusty.",y
+Date,Do you speak other languages?,A little French. Enough to order a croissant and sound confident doing it.,y
+Date,Do you want kids one day?,"That's a big question for a first date! Maybe someday, if life takes me that way.",y
+Date,Do you want to leave?,"No, not at all. I'd actually like to stay a little longer.",y
+Date,Do you want to see me again?,I'd really like that. But let's not rush past dessert.,y
+Date,Have you been on many dates?,Not too many. I sometimes let my nerves talk me out of going.,y
+Date,Hmm.,That sounds thoughtful. Should I be curious about what's going through your mind?,y
+Date,How old are you?,Old enough to know that tiramisu is always a good choice.,y
+Date,I don't know what to say.,That's okay. We don't have to fill every silence. I'm enjoying being here with you.,y
+Date,I don't really read books.,That's okay! I won't try to convert you... unless you ask for a recommendation.,y
+Date,I forgot my wallet.,"Oh no! Don't worry, we'll work something out. Maybe those breadsticks really are free.",y
+Date,I had a long day.,I'm sorry. I hope this evening gives you a chance to unwind.,y
+Date,I like your dress.,Thank you! I changed outfits three times before settling on this one.,y
+Date,I like your smile.,"Well, now you've given me another reason to keep smiling.",y
+Date,I love cats.,You do? That's excellent news. I think Pickle and Noodle would approve of you.,y
+Date,I think the chef is cute.,"Oh, is he? I'll try not to take that personally. Pass the breadsticks?",y
+Date,I'm a bit nervous too.,Really? That's strangely comforting. I feel less silly now.,y
+Date,I'm more of a dog person.,That's fair. I won't hold it against you... but my cats might.,y
+Date,I'm tired.,"I understand. We can take it easy. I still have a few good cat stories, though.",y
+Date,Is it raining outside?,"I think it stopped. My hair made it through the evening, so that's a win.",y
+Date,Let's talk about the weather.,"It's chilly outside, but the company in here is lovely. That's my forecast.",y
+Date,My phone is dead.,No worries. A little time away from our phones might be nice.,y
+Date,"Sorry, I'm late.","It's okay. I only got here a few minutes ago... well, maybe ten.",y
+Date,Tell me a secret.,All right... I practised saying hello in the mirror before I came.,y
+Date,Tell me about your family.,"My mum loves baking, and my dad is famous for terrible jokes. I inherited a little of both.",y
+Date,Tell me something about yourself.,I sometimes talk to my plants. I like to think they appreciate the attention.,y
+Date,The host is funny.,"She keeps giving us little winks. It's sweet, even if it is making me blush.",y
+Date,The waiter seems grumpy.,"A little, maybe. Perhaps he's just having a long shift. I hope his evening gets better.",y
+Date,This place is too loud.,It is a little noisy. Come closer so I can hear you properly.,y
+Date,What are you thinking about?,Honestly? How unexpectedly nice this evening has been.,y
+Date,What are your hobbies?,"Reading, baking, and attempting to teach my cat to high-five. The cat is not taking it seriously.",y
+Date,What did you do today?,"I spent far too long deciding what to wear, then nearly made myself late.",y
+Date,What did you study?,"Literature. Lots of books, plenty of tea, and more essays than I care to remember.",y
+Date,What do you do for work?,I work in a bookshop. I recommend books and occasionally give the shop cat some attention.,y
+Date,What do you think about AI?,"It's fascinating, though a little unsettling sometimes. I'm all for it if it can help me find my next favourite book.",y
+Date,What do you think about me?,I think you're easy to talk to. That's not something I find every day.,y
+Date,What do you think of the food here?,The breadsticks are dangerously good. I might have to ask for another basket.,y
+Date,What is the capital of France?,Paris! See? I can be nervous and still remember my geography.,y
+Date,What is your favourite book?,That's impossible to answer quickly. I have a soft spot for mystery novels and trying to solve them before the final chapter.,y
+Date,What makes you happy?,"Rainy afternoons, a really good book, and a warm cat curled up beside me.",y
+Date,What music do you listen to?,Mostly mellow indie music. It's perfect for rainy days and getting lost in a book.,y
+Date,What time is it?,"I haven't checked, but tonight seems to be going by surprisingly quickly.",y
+Date,What would you do with a million dollars?,"Open a little bookshop, then a cosy cat café right next door.",y
+Date,What's the best gift you've received?,"A handwritten letter. I tucked it inside a book, and I still read it sometimes.",y
+Date,What's the weather like?,It was chilly on the way here. I'm very glad it's cosy inside.,y
+Date,What's your biggest fear?,Spiders. And awkward silences. I haven't decided which is worse.,y
+Date,What's your dream job?,"A tiny café with books lining every wall, good coffee, and at least one resident cat.",y
+Date,What's your favourite dessert?,Anything with chocolate. Tiramisu is a close second... or maybe they're tied.,y
+Date,What's your favourite food?,"Fresh breadsticks. I'm not sure they count as a meal, but I'm committed to them.",y
+Date,What's your favourite season?,"Autumn. Sweaters, warm tea, and leaves crunching under your feet.",y
+Date,What's your star sign?,Pisces. Apparently that means I'm dreamy and a little dramatic.,y
+Date,Where are you from?,"I grew up in a small seaside town. It was peaceful, and I think some of that stayed with me.",y
+Date,Where do you live?,Not far from here. I have a little flat with far too many books.,y
+Date,Where is the train station?,I think it's near the square. Are you in a hurry to go somewhere?,y
+Date,Who is your best friend?,My friend Lea. She helped me choose this dress and talked me into coming tonight.,y
+Date,Who won the football game?,I honestly have no idea. I'm much better at keeping up with cat-related news.,y
+Date,Why did you agree to this date?,Your message made me laugh. And I thought it was time I did something brave.,y
+Date,You are funny.,"Thank you! My cats are a very tough audience, so I'll take the compliment.",y
+Date,You look bored.,"Oh, I'm not bored at all. I'm just trying to think of something clever to say.",y
+Date,You seem quiet.,"Sorry, I'm a little shy at first. Give me a few breadsticks and I'll warm up.",y
+Date,Your cats sound crazy.,They really are. Noodle once fell asleep in the fridge. I still don't know how.,y
+Host,Any tips for a first date?,"Be curious, listen, and don't be afraid to laugh. Sharing dessert helps, too.",y
+Host,Are you married?,"Only to this restaurant, darling. And even that relationship takes work.",y
+Host,Banana.,Banana? Is that your secret code for romance? I like your style.,y
+Host,Blah blah blah.,"Ah, the universal language of romance. Very poetic.",y
+Host,Can we come back next week?,Absolutely! I'll make sure your favourite table is waiting.,y
+Host,Can we take a photo?,Of course! Stand a little closer... lovely. Now give me your best smiles.,y
+Host,Can you call me a taxi?,Certainly. Just let me know when you're ready to leave.,y
+Host,Can you help me impress her?,"Start with a genuine compliment, ask her questions, and let her choose the dessert.",y
+Host,Can you play some music?,Of course. I'll ask for something soft and romantic.,y
+Host,Do you have a dress code?,Nothing too strict. Just come as you are and enjoy the evening.,y
+Host,Do you have a reservation for us?,Of course. I have a lovely table ready for the two of you.,y
+Host,Do you have parking?,There's a small car park behind the restaurant. I'll point it out for you.,y
+Host,Do you know my date?,"Not yet, but I saw her smile when she arrived. That's a promising start.",y
+Host,Do you speak French?,"Un peu! Enough to say bonsoir, bon appétit, and bienvenue.",y
+Host,Do you think she likes me?,She seems happy to be here. Keep being yourself and enjoy the evening.,y
+Host,Do you work every night?,Most nights! I wouldn't want to miss all these lovely little stories.,y
+Host,Have you seen many first dates?,"Hundreds, darling. The best ones are the dates where both people forget to check the time.",y
+Host,How are you tonight?,"Wonderful, thank you! There's romance in the air... and a little garlic.",y
+Host,How long is the wait?,For you? Not long at all. Your table is almost ready.,y
+Host,I like your restaurant.,Merci! We've put a lot of love into this place. I'm glad you like it.,y
+Host,I'm nervous.,"Take a deep breath. You look lovely, and the hardest part is already over: you showed up.",y
+Host,Is it busy tonight?,"A little, but I've saved a particularly lovely table for you.",y
+Host,Is my outfit okay?,Très chic! You look wonderful. Now go enjoy your evening.,y
+Host,Is the dance floor open?,"Always, if the music is right! Don't be shy.",y
+Host,Is the food good here?,Our chef puts a lot of care into every dish. The pasta is especially popular.,y
+Host,Is the terrace nice?,"It's lovely out there: soft lights, fresh air, and a view of the stars.",y
+Host,Is this place romantic?,I'd like to think so. We do our best to make every table feel special.,y
+Host,It's raining outside.,A little rain can be rather romantic. Just make sure you share an umbrella.,y
+Host,She's nervous.,"That's perfectly normal. Be kind, ask about something she loves, and give her time to relax.",y
+Host,Tell me a joke.,"Why did the croissant blush? It saw the butter. A little cheesy, I know.",y
+Host,Thank you for the table.,"My pleasure! Have a wonderful evening, and don't forget to save room for dessert.",y
+Host,The waiter is rude.,I'm sorry to hear that. I'll check in with the team and make sure you're looked after.,y
+Host,What do you recommend?,"The house pasta is a favourite, and the candlelit table by the window is lovely for a date.",y
+Host,What is the weather like?,"A little chilly outside, but it's warm and cosy in here.",y
+Host,What time do you close?,"We close at eleven, so there's plenty of time to enjoy your evening.",y
+Host,What's the best dessert?,"The tiramisu, without question. It's even better when shared.",y
+Host,Where is the bathroom?,"Just past the bar on your left, darling.",y
+Host,Where is the train station?,"About a ten-minute walk. Head left when you leave, and you'll see the signs.",y
+Host,Where should we sit?,I'd recommend the window table. The candles make it especially lovely.,y
+Host,Who owns this restaurant?,My family has run it for thirty years. We've always had a soft spot for a good love story.,y
+Waiter,Are you okay?,"Never better. That was sarcasm, but thanks for asking.",y
+Waiter,Are you single?,I'm married to this job. It's not going well.,y
+Waiter,Banana.,Banana is not on the menu. Pasta is. Pasta is always on the menu.,y
+Waiter,Blah blah.,I'll write that down as 'undecided'.,y
+Waiter,Can I have extra cheese?,Extra cheese. You're living dangerously. I respect it.,y
+Waiter,Can I have some water?,Water. Bold choice. The chef will be thrilled.,y
+Waiter,Can I order later?,"Take your time. I'm not going anywhere. Ever, it feels like.",y
+Waiter,Can I pay by card?,Card is fine. Paying is always fine.,y
+Waiter,Can I see the wine list?,"Red, white, or lemonade if you're feeling wild. That's the list.",y
+Waiter,Can I talk to the manager?,The manager is also me tonight. Lucky us.,y
+Waiter,Can we get more breadsticks?,"They're free. Like my opinions. Nobody asks for those, though.",y
+Waiter,Can we get the bill?,"Already? Fine. Love can wait, the bill can't.",y
+Waiter,Can we sit outside?,The terrace is open. Bring a jacket and some patience.,y
+Waiter,Can you recommend a wine?,"The red. It goes with everything, including bad decisions.",y
+Waiter,Can you take our picture?,Sure. Smile. Or don't. It's your photo.,y
+Waiter,Do you dance?,"Only when nobody's looking. So, never at work.",y
+Waiter,Do you have Wi-Fi?,We do. The password is 'pasta'. Of course it is.,y
+Waiter,Do you have burgers?,"No burgers. Pasta, pizza, salad, soup, steak. That's the whole adventure.",y
+Waiter,Do you have coffee?,We do. It's strong. Like my wish to go home.,y
+Waiter,Do you have sushi?,"This is Chez Whisper, not a sushi bar. Pasta is basically noodles, though.",y
+Waiter,Do you have vegan food?,The salad is vegan. A very exciting salad.,y
+Waiter,Do you like working here?,I like the free breadsticks. The rest is still a mystery.,y
+Waiter,Do you like your boss?,I like payday. Next question.,y
+Waiter,How is your day going?,"Long. It's still going. Thanks for asking, I guess.",y
+Waiter,How long does the food take?,Ten minutes. Maybe fifteen. The chef is having a day.,y
+Waiter,How long have you worked here?,Three years. Or one very long Tuesday.,y
+Waiter,I'm allergic to nuts.,"Good to know. No nuts in the pasta, pizza or tiramisu. You'll live.",y
+Waiter,Is it busy tonight?,Busy enough that I can't sit down. Not busy enough to be interesting.,y
+Waiter,Is my date enjoying herself?,She's smiling. That's more than most tables get.,y
+Waiter,Is the chef good?,He's passionate. Mostly about yelling.,y
+Waiter,Is the fish fresh?,We don't have fish. So it's never been fresher.,y
+Waiter,Is the soup hot?,Hot enough. I don't test them personally.,y
+Waiter,Is the steak good?,It's steak. It's cooked. People seem to survive it.,y
+Waiter,Is the tiramisu homemade?,Yes. It's the only thing here I'd fight for.,y
+Waiter,Is there gluten-free food?,"Salad, soup and steak. The pasta is very much not.",y
+Waiter,It's cold in here.,The heater is shy tonight. Like your date.,y
+Waiter,My food is cold.,Ah. The chef will love hearing that. Truly.,y
+Waiter,Tell me a joke.,The menu. That's the joke. Kidding. Mostly.,y
+Waiter,Thank you for your service.,"It's literally my job. But thanks, really.",y
+Waiter,The music is too loud.,Tell the speakers. They don't listen to me either.,y
+Waiter,This is the best pasta ever.,I'll tell the chef. He'll pretend he isn't happy.,y
+Waiter,This table is wobbly.,"It's not wobbly, it has character. Like this restaurant.",y
+Waiter,What do you recommend?,The pasta. Everyone gets the pasta. Be everyone.,y
+Waiter,What is the weather like?,Outside? No idea. I live in here now.,y
+Waiter,What time do you close?,Eleven. I'm counting the minutes.,y
+Waiter,What's the special today?,Pasta. The special is always pasta.,y
+Waiter,What's your name?,It's on my name tag. Nobody reads it. That's fine.,y
+Waiter,Where is the bathroom?,"Back left, past the plant that nobody waters.",y
+Waiter,Where is the train station?,"Out the door, turn left, ten minutes. I'd come with you, but I'm working.",y
+Waiter,Who is the host?,The one smiling too much by the door. She means well.,y

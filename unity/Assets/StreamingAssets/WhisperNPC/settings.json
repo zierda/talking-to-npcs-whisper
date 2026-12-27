@@ -1,0 +1,17 @@
+{
+  "modelFile": "Whisper/ggml-small.en.bin",
+  "useGpu": true,
+  "initialPrompt": "Host, Date, Waiter, table for two, window table, bar, terrace, dance floor, pasta, pizza, tiramisu, menu, bill.",
+  "benchmarkModels": [
+    "Whisper/ggml-tiny.en.bin",
+    "Whisper/ggml-base.en.bin",
+    "Whisper/ggml-small.en.bin"
+  ],
+  "minClipSec": 0.3,
+  "maxClipSec": 10,
+  "silenceRms": 0.01,
+  "saveClips": false,
+  "intentThreshold": 0.80,
+  "fuzzyMatching": true,
+  "functionWordWeight": 1.0
+}

@@ -1,0 +1,13 @@
+Host|Do you have a table for two?
+Waiter|How much is the steak?
+Waiter|What is in the soup?
+Waiter|I am allergic to nuts. Can I eat the salad?
+Waiter|Can I order?
+Waiter|How much is a glass of red wine?
+Waiter|Can I have the soup?
+Waiter|My soup is cold.
+Waiter|Do you like your job?
+Waiter|How late can we stay tonight?
+Waiter|Where can I charge my phone?
+Date|I got a new job.
+Date|Tell me about your weekend.

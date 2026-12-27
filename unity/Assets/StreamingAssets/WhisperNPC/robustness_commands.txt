@@ -1,0 +1,23 @@
+# Robustness prompts (Section 10.2). Record with PromptRecorder: Prompt File = robustness_commands.txt,
+# Condition = robust. Same format as test_commands.txt.
+
+# ---- R3: non-speech (must NOT trigger an action). Do what the text in brackets says.
+Date      | Unknown   | (cough)
+Date      | Unknown   | (laugh)
+Date      | Unknown   | (hum a short tune)
+Date      | Unknown   | (breathe out loudly)
+Date      | Unknown   | (say "hmm")
+
+# ---- R4: homophones and near words
+Waiter    | Trade     | Can I buy a dessert?
+Host      | OpenDoor  | Let us in, please
+Date      | Goodbye   | Bye for now
+Waiter    | Trade     | I'll have the soup
+Date      | Dance     | Wanna dance?
+
+# ---- R5: hesitations and long sentences
+Waiter    | Trade     | Um, can I, uh, order the pasta?
+Date      | GoTo      | So, um, let's go to the, uh, terrace
+Host      | OpenDoor  | Hi, yes, hello, we'd like a table for two, please
+Date      | HoldHand  | Can I... hold your hand?
+Date      | Follow    | Okay so, um, follow me, I think it's this way

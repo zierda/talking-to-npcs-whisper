@@ -1,0 +1,311 @@
+W|Do you have fries?|No fries. We have pasta, pizza, salad, soup and steak. Try to stay strong.
+W|Do you serve tacos?|Wrong restaurant. No tacos here. The pizza is the closest thing to fun we have.
+W|Can I get a beer?|No beer. Wine, water or lemonade. Choose your adventure.
+W|Do you have tea?|No tea. There's water, if you like it cold and disappointing.
+W|Can I have some ice cream?|No ice cream. Tiramisu is the only dessert. Luckily, it's the only good decision here.
+W|Do you have chocolate cake?|No cake. We have tiramisu. It's better than cake, and I don't say that often.
+W|I want chicken.|We don't have chicken. There's steak, if you want something that used to walk.
+W|Do you have rice?|No rice. Pasta. It's the same idea with more effort.
+W|Can I get a sandwich?|No sandwiches. Breadsticks are free, though. Use your imagination.
+W|Do you have cocktails?|No cocktails. Wine is as wild as it gets here.
+W|Do you have orange juice?|No orange juice. Lemonade is the only fruit that made it onto the menu.
+W|Is there anything for kids?|Not a kids' menu, no. But every child I've met likes pasta.
+W|What drinks do you have?|Wine, water and lemonade. I'd list more, but that's all of them.
+W|What desserts do you have?|Tiramisu. Just tiramisu. It doesn't need company.
+W|What is on the pizza?|Tomato and cheese, mostly. The chef calls it classic. I call it Tuesday.
+W|What's in the salad?|Leaves, mainly. Some tomato, for drama.
+W|What soup is it?|Soup of the day. The chef won't tell me more, and I stopped asking.
+W|How is the steak cooked?|However you like it. Rare, medium or well done. The chef only cries at one of those.
+W|I'd like my steak medium.|Medium. A person of balance. I'll tell the chef.
+W|How much does it cost?|Prices are on the menu. I just carry the plates.
+W|Is it expensive?|It's a romantic restaurant. So, a little, yes.
+W|Is the pasta fresh?|Made this morning. It's fresher than I am.
+W|Is the pasta spicy?|No, it's mild. Like my enthusiasm.
+W|Is the wine good?|It's good after the first glass. By the third, it's excellent.
+W|Red or white wine?|Red with steak, white with salad. Or ignore the rules. I do.
+W|What goes well with pasta?|Red wine. And low expectations of leaving early.
+W|What do you eat here?|Breadsticks, standing up, when nobody is looking.
+W|What's your favourite dish?|The soup. It asks nothing of me.
+W|I don't like pasta.|Then have the pizza. Same tomatoes, different shape.
+W|I'm not very hungry.|Have the soup. It's basically a warm drink with ambition.
+W|I'm starving.|Then order the steak. And eat breadsticks while you wait.
+W|I'm a vegetarian.|Pizza, pasta or salad then. The steak will try to understand.
+W|I'm on a diet.|Salad and water. My condolences.
+W|I can't eat cheese.|Then skip the pizza and the tiramisu. The steak and the salad are safe bets.
+W|This soup is too salty.|I'll take it back. The chef will be delighted to hear it.
+W|There is a hair in my food.|That's not a topping. I'll bring you a new plate right away.
+W|My steak is burnt.|I'll get you another one. The chef calls it 'extra well done'.
+W|I didn't order this.|Then someone else is about to be disappointed. I'll swap it for the right one.
+W|Where is my food?|In the kitchen, almost ready. I'll go and stare at the chef until it moves.
+W|We have been waiting for a long time.|You're right, that's too long. I'll chase the kitchen for you.
+W|Can you hurry up?|This is me hurrying. But fine, I'll ask the kitchen.
+W|Can I get a clean fork?|Of course. Fresh fork coming up. My most exciting task tonight.
+W|I dropped my fork.|It happens. I'll bring you another. Try to keep this one.
+W|I spilled my wine.|Red, I assume. It's always red. I'll get a cloth.
+W|Can we have a candle?|There's already one on the table. I can bring a second if you want to see the food.
+W|Can we have the menu?|Sure. It's short, so don't get attached. Pasta, pizza, salad, soup, steak.
+W|Can I have a straw?|One straw. For the wine, I hope not.
+W|Can you bring some salt?|Salt. Coming up. Don't tell the chef it was needed.
+W|Can I get some ice?|Ice, sure. It matches the service.
+W|Can I take the leftovers home?|Yes, I'll bring you a box. Tomorrow you will thank me.
+W|Can we share a plate?|Sure. One plate, two forks, half the dishes for me to wash.
+W|Can we split the bill?|We can. Romantic. I'll bring two receipts.
+W|Do you accept cash?|Cash, card, gratitude. I prefer the first two.
+W|Is the tip included?|No. But no pressure. I'm only standing right here.
+W|Here is a tip for you.|Oh. Thank you. Now I have to be nice for five minutes.
+W|Do you like your job?|Some nights. Ask me again when my shift ends.
+W|Why are you so grumpy?|This is my happy face. You should see me on Mondays.
+W|Why are you sarcastic?|It's free, like the breadsticks. I give out plenty of both.
+W|You are funny.|Don't tell the host. She'll want me to do it every night.
+W|You are rude.|I prefer 'honest'. But sorry. Let me get you some breadsticks.
+W|You look tired.|I am. My feet stopped speaking to me at seven.
+W|Smile a little!|I did, in 2019. It went badly.
+W|Are you having a good night?|It's a night. You two seem nice, so it's better than most.
+W|Do you have a girlfriend?|No. I have a day off on Tuesdays. It's similar.
+W|Do you have any hobbies?|Sleeping. I'm very dedicated to it.
+W|What do you do after work?|I go home and sit down. It's the best part of my day.
+W|Where are you from?|Two streets away. I never got very far.
+W|How old are you?|Old enough to know I should have been a chef. Or a cat.
+W|Do you believe in love?|I believe in tips. Love is the host's department.
+W|What should I say to her?|Ask her about her cats. Then stop talking and listen.
+W|Is this a good place for a date?|Candles, music, overpriced wine. Yes, that's the recipe.
+W|Do people propose here?|About once a month. Usually with the ring in the tiramisu. Please don't.
+W|My date is nervous.|Order the breadsticks. Nobody can panic with their mouth full.
+W|My date is late.|Give it ten minutes. I'll bring you some breadsticks so you look busy.
+W|I think I love her.|Congratulations. Will that change your order?
+W|She doesn't like me.|She hasn't left yet. In my experience, that's a good sign.
+W|Can you open the window?|I can try. It has been stuck longer than I have.
+W|It's too hot in here.|I'll open a window. The candles don't help, I know.
+W|It's too dark in here.|That's called atmosphere. I can bring another candle.
+W|Can you turn down the music?|I'll ask. The host controls the music, and she loves it.
+W|Is there a dance floor?|Yes, in the middle. People use it more than you would hope.
+W|Where is the bar?|Over there, behind me. Same drinks, taller chairs.
+W|Where can I smoke?|Outside, on the terrace. Take your time.
+W|Where is the exit?|Same door you came in. Pay first, please.
+W|Can I leave my coat somewhere?|There's a hook by the door. It has never lost a coat. Yet.
+W|I lost my keys.|Check under the table. Everything ends up there eventually.
+W|I need a doctor.|Sit down, I'll get help right now. No jokes this time.
+W|Can you call a taxi?|The host does that. I'll let her know you're ready.
+W|What day is it?|Feels like a Monday. It always feels like a Monday.
+W|Who is the chef?|A loud man with a big hat. Stay out of his kitchen.
+W|Is the kitchen clean?|Spotless. The chef yells at the dust until it leaves.
+W|Can I see the kitchen?|No. Trust me, the mystery is part of the flavour.
+W|Can I cook something?|No. We already have one person in there making bad choices.
+W|Are you a robot?|A robot would get better breaks. I'm just the waiter.
+W|What is two plus two?|Four. Will that be on the bill or separate?
+W|Tell me a story.|A couple came in, ordered pasta, and tipped well. It's a fairy tale.
+W|Can you sing for us?|No. You came here to enjoy yourselves.
+W|Happy birthday!|It's not my birthday, but I'll take it. If it's yours, there's tiramisu.
+W|It's my birthday.|Happy birthday. I'll put a candle in the tiramisu. No, I won't sing.
+W|Goodnight.|Goodnight. Walk past the plant slowly, it likes attention.
+W|Sorry to bother you.|It's fine. Being bothered is most of the job.
+W|What did you say?|Nothing important. I asked if you need anything else.
+W|I don't understand.|That makes two of us. Do you want to order something?
+W|Asdf.|I'll need that in the form of a dish.
+W|The food was great.|I'll tell the chef. He'll be unbearable all week.
+W|I changed my mind.|People do. What would you like instead?
+W|Can you recommend something light?|The salad or the soup. Both leave room for tiramisu.
+W|Do you remember me?|You had the pasta. Everyone had the pasta. So, yes.
+W|Is the water free?|Tap water is free. So are the breadsticks. You could live here.
+W|Do you like the host?|She's nice. Far too cheerful, but nice.
+H|Can I touch my phone?|Of course, darling! But your date is far more interesting than any screen.
+H|Is there somewhere to leave my coat?|Certainly! Give it to me, and I'll hang it by the door for you.
+H|Where is my date?|Right beside you, I believe! And she looks lovely tonight.
+H|Is my date here yet?|Let me look... I'm sure she won't be long. The best people arrive a little late.
+H|My date is late.|Don't worry, darling. A little waiting makes the hello sweeter.
+H|What is your name?|Just call me your host, darling. Tonight is about the two of you.
+H|Who are you?|I'm your host, and a hopeless romantic! Welcome to Chez Whisper.
+H|What is this place?|Chez Whisper, the most romantic little restaurant in town. Welcome!
+H|Why is it called Chez Whisper?|Because the best things on a first date are said quietly.
+H|How long have you been open?|My family opened it thirty years ago. The candles are newer, I promise.
+H|When do you open?|We open at six every evening, darling. Just in time for candlelight.
+H|Is the kitchen still open?|Yes, of course! We serve food until half past ten.
+H|Are you open tomorrow?|We're open every evening. I would be delighted to see you both again.
+H|What kind of food do you have?|Simple, lovely things: pasta, pizza, salad, soup and steak. And tiramisu to share!
+H|Do you have vegetarian food?|Certainly! The salad, the pizza and the pasta are all good choices.
+H|I have a nut allergy.|Thank you for telling me. Please tell the waiter too, so the chef can check your dish.
+H|Is the pasta good?|It's our most popular dish, and it's perfect for sharing.
+H|Which wine do you recommend?|A glass of red with the pasta. Simple and very romantic.
+H|What should I order?|The pasta to start the evening, and one tiramisu with two spoons.
+H|Is it expensive here?|We keep it reasonable, darling. Love shouldn't cost a fortune.
+H|Can I pay now?|There's no rush! The waiter will bring the bill when you're ready.
+H|Do we need to book?|It helps on weekends, but tonight I have space for you.
+H|I don't have a reservation.|No problem at all! I always keep a place for two.
+H|We are four people.|Four? How lovely! I can put two tables together for you.
+H|I'm alone tonight.|Then you'll have the best seat and my full attention. Welcome!
+H|Can we sit by the window?|Of course! It's my favourite spot, with the best view of the street.
+H|Can we sit outside?|The terrace is open, and the stars are out tonight. A wonderful choice.
+H|Can I bring my dog?|Dogs are welcome on the terrace. I may even find a little treat.
+H|Is there Wi-Fi?|There is, the waiter has the password. But try a little conversation first!
+H|Can we dance here?|Please do! The dance floor is right in the middle, and I love to watch couples dance.
+H|I can't dance.|Nobody can on a first date, darling! Just hold hands and sway.
+H|What music is this?|Something soft and French. I choose it myself every evening.
+H|The music is too loud.|Pardon! I'll turn it down so you can hear each other.
+H|It's cold in here.|I'll turn up the heating. Until then, sit a little closer together!
+H|It smells nice here.|That's the garlic and the fresh bread. The chef will be so happy.
+H|I love the candles.|Merci! I light every one of them myself before we open.
+H|The place looks beautiful.|You're very kind! I do all the flowers myself.
+H|You look nice.|Oh, merci! But save your compliments for your date.
+H|You are very kind.|It's my pleasure. Happy guests make happy evenings.
+H|You are funny.|I try, darling! Laughter is the best starter on the menu.
+H|Are you always this happy?|Almost always! It's hard to be sad around so many first dates.
+H|Do you like your job?|I adore it. I get to watch people fall in love and I'm paid for it.
+H|Are you French?|My grandmother was from Lyon. I kept her recipes and her accent.
+H|Are you from Paris?|Not quite, darling. But I visit every spring for inspiration.
+H|Teach me something in French.|Try 'tu es magnifique'. It means 'you are magnificent'. Use it wisely!
+H|How do you say hello in French?|You say 'bonsoir' in the evening. Say it with a smile!
+H|Do you believe in love?|Of course! I see it walk through that door every evening.
+H|Do you believe in love at first sight?|I've seen it happen at table two. Twice!
+H|What should I talk about?|Ask what makes her happy, then really listen. It works every time.
+H|I don't know what to say to her.|Start small: ask about her day. The rest will come by itself.
+H|She is so beautiful.|Then tell her, darling! She'll remember it all evening.
+H|What if she doesn't like me?|She said yes to dinner, didn't she? Be yourself and enjoy it.
+H|What if it goes badly?|Then you still had a wonderful tiramisu. But I have a good feeling!
+H|I think it is going well.|I can see it from here! Order the dessert and stay a little longer.
+H|It's not going well.|Take a breath and ask her a question about something she loves. The evening is still young.
+H|Should I hold her hand?|If she smiles and moves closer, offer yours gently. Let her decide.
+H|Should I kiss her?|Only if she wants it too, darling. There's no hurry on a first date.
+H|Should I pay the bill?|Offer kindly, and don't argue if she wants to share. Good manners are always in style.
+H|What does she like?|I heard something about cats and books. Start there!
+H|Does she like cats?|I believe she adores them. Ask her about them, and watch her smile.
+H|She is very shy.|Then be patient and kind. Shy people often have the best stories.
+H|It's our first date.|How exciting! I'll make sure everything is perfect for you two.
+H|It's our anniversary.|Félicitations! A special dessert is on the house tonight.
+H|It's my birthday.|Joyeux anniversaire! I'll ask the chef to put a candle in your tiramisu.
+H|I want to propose to her.|Oh là là! Tell me when, and I'll have the music and the candles ready.
+H|Do you have flowers?|There's a fresh rose on every table. Yours is waiting for you!
+H|Can you surprise her with something?|With pleasure! I'll send over a tiramisu with two spoons.
+H|The food is taking too long.|I'm so sorry! I'll go to the kitchen and check on it for you.
+H|My food is cold.|Oh no, I do apologise! I'll have the chef make you a fresh plate.
+H|There is a problem with our table.|I'm sorry! Tell me what's wrong, and I'll fix it right away.
+H|Our table is dirty.|Pardon! I'll have it cleaned this very minute.
+H|The waiter is slow.|I do apologise. I'll give him a gentle little push.
+H|Is the waiter always like that?|Always! But he has a good heart, somewhere under the apron.
+H|Is the waiter single?|He is, darling, but he says he's married to his shift.
+H|Who is the chef?|My cousin Marcel. He shouts a lot, but he cooks like an angel.
+H|Can I speak to the manager?|You're speaking to her, darling! How can I help?
+H|I lost my wallet.|Oh no! Let's look together. I'll ask the waiter to check the table too.
+H|I need some help.|Of course! Tell me what you need, and I'll take care of it.
+H|I feel sick.|Oh, please sit down. I'll bring you some water, and we can call someone if you need.
+H|We are leaving now.|Already? I hope you had a lovely evening. Come back soon!
+H|Can I get the bill?|Certainly! I'll send the waiter over with it.
+H|Can you recommend another restaurant?|You're breaking my heart, darling! But the little bistro by the square is nice.
+H|What can we do after dinner?|Take a walk along the river. It's beautiful at night, and very romantic.
+H|Is there a cinema nearby?|Yes, just behind the square. Dinner first, then a film. Parfait!
+H|Where is the bar?|On your right, darling. It's a good place for one last drink.
+H|Where can I park?|Behind the restaurant, there's a small car park for our guests.
+H|What time is it?|Early enough for dessert, darling! We're open until eleven.
+H|Is it safe to walk home?|It's a quiet neighbourhood, but I'm happy to call you a taxi.
+H|Are you a robot?|Me? With this much romance in my heart? Never!
+H|What is two plus two?|Four, darling. But tonight, one plus one is much more interesting.
+H|Who won the football game?|I have no idea! I only keep score of successful first dates.
+H|Tell me a story.|Two strangers once shared our last tiramisu. They got married here a year later.
+H|I hate this place.|I'm sorry to hear that! Tell me what went wrong, and I'll try to make it right.
+H|You are annoying.|Oh, pardon! I get carried away. I'll leave you two in peace.
+H|I'm bored.|We can't have that! The dance floor is empty and waiting for you.
+H|I'm hungry.|Then you've come to the right place! The chef has fresh pasta ready.
+H|I'm tired.|Then sit, relax, and let us take care of everything.
+H|What did you say?|I said welcome, darling! Is there anything I can do for you?
+H|I don't understand.|My fault, I talk too fast! Tell me what you need, and I'll help.
+H|Asdf.|I didn't quite catch that, darling. Could you say it once more?
+D|What are your cats called?|Pickle and Noodle. Pickle is the boss, and Noodle is mostly confused.
+D|Tell me about your cats.|Pickle steals my socks and Noodle sleeps on my books. I love them both far too much.
+D|Can I meet your cats?|Maybe one day! They'll want to interview you first.
+D|Do you like dogs?|I do! I'm just more used to cats. Dogs are so honest about being happy.
+D|How was your day?|It was good, but I kept looking at the clock. I was a bit excited about tonight.
+D|How are you?|I'm good! A little nervous, but in a nice way. How are you?
+D|How did you get here?|I walked. It's not far, and it helped me calm down a bit.
+D|Did you find the place easily?|Yes, but I walked past it twice before I was brave enough to come in.
+D|Have you been here before?|No, it's my first time. I like it, it feels very cosy.
+D|What are you going to order?|Probably the pasta. And all of the breadsticks.
+D|What should we eat?|Shall we share a pizza? Then we'll still have room for tiramisu.
+D|Do you like pizza?|I love it. I always eat the crust first, which I know is strange.
+D|Do you like pasta?|Yes! I'm a bit messy with it, though. Please don't look too closely.
+D|Do you like the wine?|It's nice! I'm drinking it slowly, or I'll start telling cat stories.
+D|Are you a vegetarian?|No, but I don't eat much meat. I mostly live on bread and pasta.
+D|Is there anything you don't eat?|Olives. I've tried so many times, and I just can't like them.
+D|Do you like coffee?|Very much. I need one before I can speak in the morning.
+D|Can you bake?|Yes, baking is my thing! My lemon cake is the only thing I'm truly proud of.
+D|What is your favourite film?|Anything with a rainy bookshop in it. I've watched some of them ten times.
+D|What is your favourite song?|I change my mind every week. Right now it's something slow with a piano.
+D|What is your favourite animal?|Cats, of course. But I have a soft spot for hedgehogs too.
+D|What is your favourite place?|A bench by the river, with a book and a warm drink. It's quiet there.
+D|What was the last book you read?|A mystery set on a train. I guessed the ending wrong, as usual.
+D|Can you recommend a book?|Yes! Start with a good mystery. Tell me what you like, and I'll find you one.
+D|Who is your favourite writer?|Agatha Christie. I still never guess who did it.
+D|I love reading.|Really? What are you reading now? I always want to know.
+D|I work in a restaurant too.|Oh, really? Then you must notice everything here. How does it compare?
+D|I am a student.|That's nice! What are you studying? I still miss the library sometimes.
+D|I study engineering.|That sounds difficult! I'm impressed. I can barely fix a bookshelf.
+D|I make video games.|That's so cool! Can you put a cat in one of them? For me?
+D|I am from Istanbul.|I've always wanted to go there! I heard the city is full of cats.
+D|I like to travel.|Me too, at least in my head. Where was your favourite trip?
+D|I like music.|What kind? I love slow songs, especially when it's raining.
+D|I play the guitar.|Oh, I'd love to hear you play sometime. I only know a little piano.
+D|I have a dog.|Aw, what's their name? I hope they would like me.
+D|I don't like cats.|Oh. That's all right... I'll just tell mine that you're busy.
+D|I'm allergic to cats.|Oh no! That's going to be tricky. I'll brush my coat very carefully.
+D|You are beautiful.|Thank you. I'm probably turning red now, aren't I?
+D|You have beautiful eyes.|Oh... thank you. Now I don't know where to look.
+D|You are smart.|That's kind of you. It's mostly all the mystery novels.
+D|You are cute.|Thank you. You're making me blush, you know.
+D|I like you.|I like you too. I'm glad I was brave enough to come.
+D|I missed you.|That's sweet. I was looking forward to seeing you too.
+D|I am having a great time.|Me too. I was so worried before, and now I don't want it to end.
+D|Can I see you again?|Yes, I'd like that. Maybe a walk and a bookshop next time?
+D|What are you doing tomorrow?|I work in the bookshop until five. After that, I'm free.
+D|Can I have your number?|Yes. I'll write it down for you, my hands are a bit shaky though.
+D|Can I walk you home?|I'd like that. It's not far, and the walk is pretty at night.
+D|Can I kiss you?|Maybe at the end of the evening. Ask me again then?
+D|Are you single?|Yes, I am. I wouldn't be here otherwise!
+D|Do you have a boyfriend?|No. Just two cats who think they own me.
+D|When was your last relationship?|A while ago. I needed some time for myself after that.
+D|What do you look for in a person?|Kindness, mostly. And someone who doesn't mind a quiet evening.
+D|What do you want in life?|Something simple. Good books, good people, and a small garden.
+D|What makes you laugh?|Terrible jokes. My dad tells them all the time.
+D|What makes you sad?|Goodbyes at train stations. Even when they're not mine.
+D|What are you good at?|Finding the right book for people. It's a small talent, but I like it.
+D|What are you bad at?|Small talk. You may have noticed.
+D|What annoys you?|People who fold the corners of books. Please say you don't.
+D|What did you want to be as a child?|A librarian or a detective. I ended up somewhere in between.
+D|What was school like for you?|I was the quiet one in the library. I liked it that way.
+D|Do you like your family?|Yes, very much. They're loud and I'm not, so it balances out.
+D|Do you live alone?|Just me and the cats. They make sure I'm never really alone.
+D|Do you like the city?|I like the small streets and the bookshops. The noise, not so much.
+D|Do you like nature?|Yes, especially quiet forests. As long as there's a warm drink afterwards.
+D|Do you like summer?|I like the evenings. The days are a bit too hot for me.
+D|Do you like flowers?|I love them. My cats love them too, but as a snack.
+D|Do you like art?|I do. I like small museums where you can sit and look for a long time.
+D|Do you like cooking together?|That sounds fun. You can cook, and I'll be in charge of dessert.
+D|Do you drive?|I have a licence, but I'm a nervous driver. I prefer trains.
+D|Do you smoke?|No, I never have. I'd rather spend the money on books.
+D|Are you cold?|A little, but I'm fine. The candles help.
+D|Are you comfortable?|Yes, thank you for asking. That's really thoughtful.
+D|Are you angry with me?|No, not at all! I just go quiet when I'm thinking.
+D|Are you shy?|Very. But it's getting easier to talk to you.
+D|Why are you so quiet?|I'm sorry, I'm just a bit shy. I'm listening to everything, though.
+D|Is something wrong?|No, everything's fine. I was just enjoying the moment.
+D|Did I say something wrong?|No, not at all. I'm just a little slow with answers when I'm nervous.
+D|I'm sorry.|It's all right, really. Let's have another breadstick and start again.
+D|I'm bored.|Oh. Shall we try the dance floor, or play a question game?
+D|Let's play a game.|All right! Two truths and one lie. You go first.
+D|Ask me a question.|Okay... what's something that always makes you smile?
+D|Tell me something interesting.|Cats sleep for about two thirds of their lives. I'm a little jealous.
+D|I'm hungry.|Me too. Let's order soon, before I eat all the breadsticks.
+D|I'm cold.|Oh, do you want my scarf? It has some cat hair on it, sorry.
+D|I feel sick.|Oh no. Do you want some water or some fresh air? We can go if you need to.
+D|I have a headache.|I'm sorry. We can sit somewhere quieter if that helps.
+D|My mother is calling.|Answer it, that's fine! I'll guard the breadsticks.
+D|I have to go to the bathroom.|Of course, I'll be right here. I promise not to eat your food.
+D|I need to leave soon.|Oh, okay. I'm glad we had this evening, even if it was short.
+D|The food is delicious.|It really is. I'm trying to eat slowly so it lasts longer.
+D|The food is bad.|Is it? You can have some of mine if you like.
+D|The candles are nice.|They are. Everything looks a bit softer in this light.
+D|What do you think of the host?|She's so cheerful. I think she really wants this to go well.
+D|What do you think of the waiter?|He's funny in a gloomy way. I think he secretly likes us.
+D|Is this your first date?|Not my first ever, but the first one in a long time.
+D|Are you a robot?|No! I'm just awkward. I can see why you'd ask, though.
+D|What is two plus two?|Four. Please don't make it harder, I'm already nervous.
+D|What did you say?|Oh, sorry, I speak too quietly. I said I'm having a nice time.
+D|I don't understand.|Sorry, I'm not explaining it well. I just meant that I like being here.
+D|Asdf.|Sorry, I didn't catch that. Could you say it again?

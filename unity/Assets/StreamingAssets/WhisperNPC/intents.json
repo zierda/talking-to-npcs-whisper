@@ -1,0 +1,725 @@
+{
+  "slots": [
+    {
+      "name": "place",
+      "values": [
+        "window|window table|window seat",
+        "bar|counter",
+        "terrace|outside|patio",
+        "dance floor|dancefloor",
+        "center|middle|middle table|center table",
+        "entrance|door|front door"
+      ]
+    },
+    {
+      "name": "dish",
+      "values": [
+        "pasta|spaghetti",
+        "pizza",
+        "salad",
+        "soup",
+        "steak",
+        "wine|glass of wine|red wine|white wine",
+        "water",
+        "lemonade",
+        "breadsticks|breadstick|bread stick|bread",
+        "dessert|cake|ice cream|tiramisu",
+        "bill|check"
+      ]
+    }
+  ],
+  "unknownReplies": [
+    {
+      "npc": "*",
+      "text": "Sorry, could you say that again?"
+    },
+    {
+      "npc": "Host",
+      "text": "Pardon? Speak up, love is in the air and it's loud."
+    },
+    {
+      "npc": "Host",
+      "text": "Sorry, I didn't catch that. Too busy watching you two."
+    },
+    {
+      "npc": "Host",
+      "text": "Hmm? Say that again, darling. My ears are full of romance."
+    },
+    {
+      "npc": "Host",
+      "text": "I missed that. But whatever it was, she'll love it."
+    },
+    {
+      "npc": "Host",
+      "text": "Pardon? The violinist is very enthusiastic tonight."
+    },
+    {
+      "npc": "Date",
+      "text": "Sorry, I... got distracted. What did you say?"
+    },
+    {
+      "npc": "Date",
+      "text": "Um, the music is loud. Could you say that again?"
+    },
+    {
+      "npc": "Date",
+      "text": "I'm sorry, I was nodding but I didn't understand at all."
+    },
+    {
+      "npc": "Date",
+      "text": "Was that a pickup line? I think I missed it. Again?"
+    },
+    {
+      "npc": "Date",
+      "text": "Sorry! I was thinking about something else. Say it again?"
+    },
+    {
+      "npc": "Date",
+      "text": "Hmm? You lost me there. One more time?"
+    },
+    {
+      "npc": "Waiter",
+      "text": "No idea what that was. Again."
+    },
+    {
+      "npc": "Waiter",
+      "text": "Didn't catch that. Didn't try very hard either."
+    },
+    {
+      "npc": "Waiter",
+      "text": "I'm going to need words I understand."
+    },
+    {
+      "npc": "Waiter",
+      "text": "Sure. Whatever that was. Want to try again?"
+    },
+    {
+      "npc": "Waiter",
+      "text": "My shift ends in an hour. Please be clearer before then."
+    }
+  ],
+  "intents": [
+    {
+      "name": "Greet",
+      "npcs": [
+        "*"
+      ],
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "hi there",
+        "good evening",
+        "good morning",
+        "greetings"
+      ],
+      "replies": [
+        {
+          "npc": "Host",
+          "text": "Good evening! Oh, a date? How lovely. Welcome to Chez Whisper."
+        },
+        {
+          "npc": "Host",
+          "text": "Bonsoir! You two look adorable together already."
+        },
+        {
+          "npc": "Date",
+          "text": "Oh! Hi... you're here. I mean, hi! You look nice."
+        },
+        {
+          "npc": "Date",
+          "text": "Hey... sorry, I'm a little nervous. Hi!"
+        },
+        {
+          "npc": "Waiter",
+          "text": "Hello. I'm your waiter. Unfortunately."
+        },
+        {
+          "npc": "Waiter",
+          "text": "Hi. Breadsticks are free. Enjoy, I guess."
+        }
+      ]
+    },
+    {
+      "name": "AskInfo",
+      "npcs": [
+        "Host",
+        "Waiter"
+      ],
+      "patterns": [
+        "what is good here",
+        "what do you recommend",
+        "any recommendations",
+        "what is the special",
+        "today special",
+        "what is on the menu",
+        "can i see the menu",
+        "what time do you close"
+      ],
+      "replies": [
+        {
+          "npc": "Host",
+          "text": "The tiramisu is perfect for sharing. Just saying."
+        },
+        {
+          "npc": "Host",
+          "text": "Chef recommends the pasta. One plate, two forks? Very romantic."
+        },
+        {
+          "npc": "Waiter",
+          "text": "Menu: pasta, pizza, salad, soup, steak. Tiramisu for dessert. Special is pasta. It's always pasta."
+        },
+        {
+          "npc": "Waiter",
+          "text": "We have pasta, pizza, salad, soup and steak. Drinks: wine, water, lemonade. Thrilling, I know."
+        },
+        {
+          "npc": "Waiter",
+          "text": "Pasta, pizza, steak, soup, salad. Breadsticks are free. The tiramisu is the only exciting thing here."
+        }
+      ]
+    },
+    {
+      "name": "Follow",
+      "npcs": [
+        "Date"
+      ],
+      "patterns": [
+        "follow me",
+        "come with me",
+        "come along",
+        "come on",
+        "let us go",
+        "this way"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "Okay! Lead the way."
+        },
+        {
+          "npc": "*",
+          "text": "Right behind you... don't walk too fast."
+        }
+      ]
+    },
+    {
+      "name": "Wait",
+      "npcs": [
+        "Date"
+      ],
+      "patterns": [
+        "wait",
+        "wait here",
+        "wait for me",
+        "stay",
+        "stay here",
+        "stop",
+        "hold on"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "Okay, I'll wait here. Don't forget about me!"
+        },
+        {
+          "npc": "*",
+          "text": "Sure, I'll be right here. Just... come back, okay?"
+        }
+      ]
+    },
+    {
+      "name": "GoTo",
+      "npcs": [
+        "Date"
+      ],
+      "slot": "place",
+      "missingSlotQuestion": "where",
+      "patterns": [
+        "go to",
+        "go to the",
+        "let us go to",
+        "walk to",
+        "head to",
+        "take me to",
+        "let us sit",
+        "let us sit at the",
+        "sit at the"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "The {slot}? Okay, let's go!"
+        },
+        {
+          "npc": "*",
+          "text": "Ooh, the {slot}. I'll meet you there."
+        }
+      ]
+    },
+    {
+      "name": "OpenDoor",
+      "npcs": [
+        "Host"
+      ],
+      "patterns": [
+        "do you have a table",
+        "open the door",
+        "open the gate",
+        "table for two",
+        "a table please",
+        "can we come in",
+        "let us in",
+        "we have a reservation",
+        "reservation"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "A table for two? Of course! I saved the best one for you."
+        },
+        {
+          "npc": "*",
+          "text": "Right this way, lovebirds. Candlelight is on the house."
+        }
+      ]
+    },
+    {
+      "name": "Trade",
+      "npcs": [
+        "Waiter"
+      ],
+      "slot": "dish",
+      "missingSlotQuestion": "order",
+      "patterns": [
+        "can i order",
+        "i would like",
+        "we would like",
+        "i will have",
+        "can i get",
+        "can we get",
+        "can i have",
+        "bring us",
+        "order",
+        "can i buy",
+        "i want to buy"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "One {slot}. Fine."
+        },
+        {
+          "npc": "*",
+          "text": "The {slot}. Wow. Bold choice. I'll get it."
+        },
+        {
+          "npc": "*",
+          "text": "{slot}. Coming. Eventually."
+        }
+      ]
+    },
+    {
+      "name": "Goodbye",
+      "npcs": [
+        "*"
+      ],
+      "patterns": [
+        "bye",
+        "goodbye",
+        "good bye",
+        "see you",
+        "see you later",
+        "good night",
+        "farewell",
+        "thank you goodbye",
+        "thank you bye",
+        "thanks bye",
+        "thanks goodbye"
+      ],
+      "replies": [
+        {
+          "npc": "Host",
+          "text": "Good night! Come back together, okay?"
+        },
+        {
+          "npc": "Date",
+          "text": "Good night... I really had fun tonight."
+        },
+        {
+          "npc": "Waiter",
+          "text": "Bye. Finally. I mean, have a nice night."
+        }
+      ]
+    },
+    {
+      "name": "Thanks",
+      "extension": true,
+      "npcs": [
+        "Host",
+        "Waiter"
+      ],
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thank you so much",
+        "thanks a lot",
+        "thank you very much",
+        "much appreciated",
+        "appreciate it",
+        "cheers"
+      ],
+      "replies": [
+        {
+          "npc": "Host",
+          "text": "My pleasure! Now go, she's waiting for you."
+        },
+        {
+          "npc": "Host",
+          "text": "Anything for true love. Enjoy your evening!"
+        },
+        {
+          "npc": "Waiter",
+          "text": "Yeah. You're welcome."
+        },
+        {
+          "npc": "Waiter",
+          "text": "Sure. It's literally my job."
+        },
+        {
+          "npc": "Waiter",
+          "text": "Don't thank me. Thank the chef. He needs it."
+        }
+      ]
+    },
+    {
+      "name": "Dance",
+      "extension": true,
+      "npcs": [
+        "Date"
+      ],
+      "moodGate": 3,
+      "moodDelta": 1,
+      "patterns": [
+        "do you want to dance",
+        "shall we dance",
+        "let us dance",
+        "dance with me",
+        "want to dance",
+        "dance"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "when": "accepted",
+          "text": "Okay! Just don't laugh if I step on your feet."
+        },
+        {
+          "npc": "*",
+          "when": "accepted",
+          "text": "Really? Okay... let's do it!"
+        },
+        {
+          "npc": "*",
+          "when": "refused",
+          "text": "Maybe later? I'm still a bit shy..."
+        },
+        {
+          "npc": "*",
+          "when": "refused",
+          "text": "Um... let's talk a little more first."
+        }
+      ]
+    },
+    {
+      "name": "HoldHand",
+      "extension": true,
+      "npcs": [
+        "Date"
+      ],
+      "moodGate": 4,
+      "moodDelta": 1,
+      "patterns": [
+        "can i hold your hand",
+        "hold your hand",
+        "hold my hand",
+        "hold hands",
+        "take my hand"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "when": "accepted",
+          "text": "...okay. Yes. My hands are a bit sweaty, sorry."
+        },
+        {
+          "npc": "*",
+          "when": "accepted",
+          "text": "I was hoping you'd ask..."
+        },
+        {
+          "npc": "*",
+          "when": "refused",
+          "text": "Oh! Um, maybe a little later?"
+        },
+        {
+          "npc": "*",
+          "when": "refused",
+          "text": "Let's go slow, okay? I'm not ready yet."
+        }
+      ]
+    },
+    {
+      "name": "Compliment",
+      "extension": true,
+      "npcs": [
+        "Date"
+      ],
+      "moodDelta": 1,
+      "patterns": [
+        "you look beautiful",
+        "you look great",
+        "you look nice",
+        "you look amazing",
+        "you are beautiful",
+        "you are amazing",
+        "you are funny",
+        "i like your"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "Stop it... you're making me blush."
+        },
+        {
+          "npc": "*",
+          "text": "Really? Thank you... you look really nice too."
+        },
+        {
+          "npc": "*",
+          "text": "Oh... wow. Nobody's told me that in a while."
+        }
+      ]
+    },
+    {
+      "name": "Joke",
+      "extension": true,
+      "npcs": [
+        "Date"
+      ],
+      "moodDelta": 1,
+      "patterns": [
+        "tell me a joke",
+        "tell a joke",
+        "know any jokes",
+        "say something funny",
+        "make me laugh"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "Okay, um... what do you call fake spaghetti? An impasta! ...Sorry."
+        },
+        {
+          "npc": "*",
+          "text": "I asked the waiter for something light. He brought a candle. He didn't laugh either."
+        },
+        {
+          "npc": "*",
+          "text": "Why did the cookie see a doctor? It felt crummy. Hehe."
+        }
+      ]
+    },
+    {
+      "name": "Insult",
+      "extension": true,
+      "npcs": [
+        "Date"
+      ],
+      "moodDelta": -1,
+      "patterns": [
+        "you look ugly",
+        "you look terrible",
+        "you look bad",
+        "you look awful",
+        "you are ugly",
+        "you are boring",
+        "you are annoying",
+        "you are stupid",
+        "you are weird",
+        "you are rude",
+        "you are terrible",
+        "i do not like your",
+        "you smell",
+        "this is boring",
+        "you talk too much",
+        "shut up",
+        "go away",
+        "this date is boring",
+        "what is wrong with you",
+        "i hate your dress",
+        "i hate your hair",
+        "i hate you",
+        "i hate this"
+      ],
+      "replies": [
+        {
+          "npc": "Date",
+          "text": "Oh... wow. Okay. That really hurt."
+        },
+        {
+          "npc": "Date",
+          "text": "Excuse me?! I spent an hour getting ready for this."
+        },
+        {
+          "npc": "Date",
+          "text": "...I'm going to pretend you didn't say that. Barely."
+        },
+        {
+          "npc": "Date",
+          "text": "Wow. My cats are nicer than you."
+        }
+      ]
+    },
+    {
+      "name": "AskDate",
+      "extension": true,
+      "npcs": [
+        "Date"
+      ],
+      "patterns": [
+        "do you like",
+        "did you have fun",
+        "are you having fun",
+        "what do you think",
+        "tell me about yourself",
+        "what is your favorite",
+        "do you have"
+      ],
+      "replies": [
+        {
+          "npc": "*",
+          "text": "Me? Um... cats, books, and breadsticks. In that order."
+        },
+        {
+          "npc": "*",
+          "text": "Honestly? This is the best date I've had in a long time."
+        },
+        {
+          "npc": "*",
+          "text": "Ask me again after dessert, I'm still nervous."
+        },
+        {
+          "npc": "*",
+          "text": "Oh, good question! But you first."
+        }
+      ]
+    },
+    {
+      "name": "Yes",
+      "dialogueOnly": true,
+      "extension": true,
+      "patterns": [
+        "yes",
+        "yeah",
+        "yep",
+        "sure",
+        "of course",
+        "definitely",
+        "absolutely",
+        "i do",
+        "i love it",
+        "why not",
+        "okay",
+        "ok",
+        "yes please"
+      ]
+    },
+    {
+      "name": "No",
+      "dialogueOnly": true,
+      "extension": true,
+      "patterns": [
+        "no",
+        "nope",
+        "nah",
+        "not really",
+        "not at all",
+        "i do not",
+        "no thanks",
+        "i hate it"
+      ]
+    },
+    {
+      "name": "CatPerson",
+      "dialogueOnly": true,
+      "extension": true,
+      "patterns": [
+        "cat",
+        "cats",
+        "cat person",
+        "kitten",
+        "kittens",
+        "meow"
+      ]
+    },
+    {
+      "name": "DogPerson",
+      "dialogueOnly": true,
+      "extension": true,
+      "patterns": [
+        "dog",
+        "dogs",
+        "dog person",
+        "puppy",
+        "puppies",
+        "woof"
+      ]
+    },
+    {
+      "name": "Dish",
+      "dialogueOnly": true,
+      "extension": true,
+      "slot": "dish",
+      "patterns": [
+        "pasta",
+        "spaghetti",
+        "pizza",
+        "salad",
+        "soup",
+        "steak",
+        "wine",
+        "water",
+        "lemonade",
+        "breadsticks",
+        "breadstick",
+        "bread stick",
+        "dessert",
+        "cake",
+        "ice cream",
+        "tiramisu",
+        "bill",
+        "check"
+      ]
+    },
+    {
+      "name": "Place",
+      "dialogueOnly": true,
+      "extension": true,
+      "slot": "place",
+      "patterns": [
+        "window",
+        "bar",
+        "counter",
+        "terrace",
+        "outside",
+        "patio",
+        "dance floor",
+        "center",
+        "middle",
+        "entrance",
+        "door"
+      ]
+    }
+  ]
+}

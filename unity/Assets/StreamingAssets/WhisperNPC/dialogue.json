@@ -1,0 +1,331 @@
+{
+  "firstQuestionAfterSec": 6,
+  "askEverySec": 12,
+  "answerTimeoutSec": 6,
+  "questions": [
+    {
+      "id": "food",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 0,
+      "texts": [
+        "So... um, do you like the food? I wasn't sure about this place.",
+        "How's your food? Mine is really good, I think. I've been too nervous to taste it."
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 1,
+          "replies": [
+            "Oh good! I picked this place, so... phew.",
+            "Me too! Okay, one less thing to worry about."
+          ]
+        },
+        {
+          "intent": "No",
+          "moodDelta": 0,
+          "replies": [
+            "Oh no... I'm so sorry. I should have picked somewhere else."
+          ],
+          "next": "dessert"
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh, okay. So you're not listening to me.",
+        "Right. Talking to myself again. Great."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "Hellooo? I asked if you like the food. It's not a trick question.",
+        "Okay, I'll ask again, since you're clearly busy staring at the breadsticks. Do you like the food?"
+      ]
+    },
+    {
+      "id": "dessert",
+      "npc": "Date",
+      "texts": [
+        "Maybe... we could get dessert instead? If you want, I mean."
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 1,
+          "replies": [
+            "Yay! Um, I mean... great. Waiter, dessert please!"
+          ],
+          "action": "Waiter:Trade:dessert"
+        },
+        {
+          "intent": "No",
+          "moodDelta": 0,
+          "replies": [
+            "That's fine! More breadsticks for me, I guess."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Hello? ...I'll take that as a maybe."
+      ]
+    },
+    {
+      "id": "often",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 0,
+      "texts": [
+        "So, um... do you come here often? Sorry, that sounded like a pickup line.",
+        "Have you been here before? I've walked past it like a hundred times."
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 0,
+          "replies": [
+            "Oh, so you're a regular! Then you can tell me what's good.",
+            "Really? Then I'm glad you brought me to your place."
+          ]
+        },
+        {
+          "intent": "No",
+          "moodDelta": 1,
+          "replies": [
+            "Me neither! So it's a first time for both of us. That's kind of nice.",
+            "Good. Then we're both new here. Less pressure."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh, okay. So you're not listening to me."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "Um, earth to you? Do you come here often?",
+        "I'll pretend you didn't hear me. Do you come here often?"
+      ]
+    },
+    {
+      "id": "pet",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 0,
+      "texts": [
+        "Okay, important question. Cats or dogs? Please say the right one.",
+        "Be honest... are you a cat person or a dog person?"
+      ],
+      "answers": [
+        {
+          "intent": "CatPerson",
+          "moodDelta": 1,
+          "replies": [
+            "Cats! I knew I liked you. I have two at home.",
+            "Yes! Okay, you passed the test. There was a test."
+          ]
+        },
+        {
+          "intent": "DogPerson",
+          "moodDelta": 0,
+          "replies": [
+            "Dogs are nice too... I guess. We can still be friends.",
+            "Hmm. I'll allow it. My cats might not."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh, okay. So you're not listening to me. My cats would never do this."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "Wow, so you need time to think about this? Cats or dogs?",
+        "I'm waiting... cats or dogs? Choose wisely."
+      ]
+    },
+    {
+      "id": "dance",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 2,
+      "texts": [
+        "I love this song... do you like dancing? I'm not very good at it."
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 1,
+          "replies": [
+            "Okay! Just... don't laugh at me, okay?"
+          ],
+          "action": "Date:Dance"
+        },
+        {
+          "intent": "No",
+          "moodDelta": 0,
+          "replies": [
+            "That's okay. Honestly, I was a bit scared anyway."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh, okay. So you're not listening. I'll just dance alone in my head."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "Did you hear me, or are you pretending? Do you like dancing?"
+      ]
+    },
+    {
+      "id": "night",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 3,
+      "texts": [
+        "Can I ask you something? Are you... having a nice time tonight?"
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 1,
+          "replies": [
+            "Really? Me too. I was so nervous before, but this is nice."
+          ]
+        },
+        {
+          "intent": "No",
+          "moodDelta": -1,
+          "replies": [
+            "Oh... okay. Well, at least the breadsticks were good."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh, okay. I guess that's my answer."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "Okay, rude. I'll ask one more time. Are you having a nice time?"
+      ]
+    },
+    {
+      "id": "lovefirst",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 4,
+      "texts": [
+        "This is a weird question, but... do you believe in love at first sight?"
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 1,
+          "replies": [
+            "Me too. I mean, not that I... okay, I'm going to stop talking now."
+          ]
+        },
+        {
+          "intent": "No",
+          "moodDelta": -1,
+          "replies": [
+            "Oh. Yeah, me neither. Totally. Haha... more water?"
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh. Okay. I'll take that as a no..."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "You can't just ignore that question! Do you believe in love at first sight?"
+      ]
+    },
+    {
+      "id": "seconddate",
+      "npc": "Date",
+      "opener": true,
+      "minMood": 5,
+      "priority": true,
+      "texts": [
+        "So, um... I had a really great time tonight. Would you maybe want to do this again? Like... a second date?"
+      ],
+      "answers": [
+        {
+          "intent": "Yes",
+          "moodDelta": 0,
+          "replies": [
+            "Really? Okay. Yes. I'm... I'm very happy right now."
+          ],
+          "action": "Host:Say:I knew it! I always know. Table for two, next Friday?; Game:Banner:LEVEL 2 UNLOCKED|Second Date"
+        },
+        {
+          "intent": "No",
+          "moodDelta": -2,
+          "replies": [
+            "Oh. Okay... that's fine. I'll just... finish my breadstick."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Oh... okay. So you're not even going to answer that."
+      ],
+      "noAnswerMoodDelta": -1,
+      "repeatTexts": [
+        "Hey, I'm being brave here! Do you want a second date or not?"
+      ]
+    },
+    {
+      "id": "order",
+      "npc": "Waiter",
+      "texts": [
+        "So. What can I get you?",
+        "What would you like? Take your time. Not too much time."
+      ],
+      "answers": [
+        {
+          "intent": "Dish",
+          "replies": [
+            "One {slot}. Fine.",
+            "{slot}. Great. Riveting choice."
+          ],
+          "action": "Waiter:Trade:{slot}"
+        },
+        {
+          "intent": "No",
+          "replies": [
+            "Alright. I'll come back later.",
+            "Fine. Wave if you change your mind."
+          ]
+        }
+      ],
+      "noAnswerReplies": [
+        "Okay. I'll come back in a little while then."
+      ],
+      "keepOpenFor": [
+        "AskInfo",
+        "Thanks",
+        "Greet"
+      ],
+      "timeoutSec": 9,
+      "repeatTexts": [
+        "No rush. I'll wait... So, what can I get you?",
+        "Take your time. I'm not going anywhere. ...What would you like?"
+      ]
+    },
+    {
+      "id": "where",
+      "npc": "Date",
+      "texts": [
+        "Sure! Um... where to?"
+      ],
+      "answers": [
+        {
+          "intent": "Place",
+          "replies": [
+            "The {slot}? Okay, let's go!"
+          ],
+          "action": "Date:GoTo:{slot}"
+        }
+      ],
+      "noAnswerReplies": [
+        "I'll just... stay here then."
+      ]
+    }
+  ]
+}
